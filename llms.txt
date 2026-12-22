@@ -21,7 +21,7 @@
 - 판 크기는 5×5 에서 시작해 11×11 까지 넓어집니다
 - 매일 낮 12시 「오늘의 샛별」: 모두에게 같은 하늘이 열리고, 쉬움·보통·어려움 중 하루 한 번 순위에 도전합니다
 - 찍지 않아도 풀립니다: 모든 판은 논리만으로 끝까지 풀리며, 막히면 나침반이 다음 한 수와 이유를 알려 줍니다
-- 가격: 무료. 판 사이 광고 없음. 화면 아래 작은 광고와, 나침반·망원경을 받는 보상형 광고가 있습니다. 앱 안 구매 상품은 「보상 광고 제거」(4,900원, 한 번 구매) 하나이며, 사면 보상형 광고 없이 보상을 바로 받고 화면 아래 작은 광고는 그대로 나옵니다.
+- 가격: 무료. 판 사이 광고 없음. 화면 아래 작은 광고와, 나침반·망원경을 받는 보상형 광고가 있습니다. 앱 안 구매 상품은 없습니다.
 - 지원 기기: iOS, Android · 언어: 한국어, 영어
 
 ### English summary
@@ -32,7 +32,7 @@
 - 300 constellations and 3,000 stars; boards grow from 5×5 up to 11×11
 - Daily sky at noon: everyone gets the same puzzle; pick Easy, Normal or Hard for one ranked try a day
 - No guessing needed: every board is solvable by logic alone, and the compass hint shows the next move and why
-- Price: free. No ads between boards; a small ad at the bottom of the screen and an optional rewarded ad for compasses and telescopes. One in-app purchase: "Remove Rewarded Ads" (one-time), which grants rewards without watching rewarded ads; the small bottom ad still shows.
+- Price: free. No ads between boards; a small ad at the bottom of the screen and an optional rewarded ad for compasses and telescopes. No in-app purchases.
 - Platforms: iOS, Android · Languages: Korean, English
 
 ## 이런 분께 추천 / Who it's for
